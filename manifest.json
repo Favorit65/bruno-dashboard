@@ -5897,7 +5897,7 @@
   },
   "2026-11-09": {
    "complete": true,
-   "fetchedAt": "2026-12-05T23:15:35.706998+00:00",
+   "fetchedAt": "2026-12-06T03:57:51.466063+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 16469,
@@ -6033,7 +6033,7 @@
   },
   "2026-11-16": {
    "complete": true,
-   "fetchedAt": "2026-12-05T23:16:02.132416+00:00",
+   "fetchedAt": "2026-12-06T03:58:16.273060+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 13188,
@@ -6166,7 +6166,7 @@
   },
   "2026-11-23": {
    "complete": true,
-   "fetchedAt": "2026-12-05T23:16:57.013621+00:00",
+   "fetchedAt": "2026-12-06T03:59:11.507137+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 16705,
@@ -6308,7 +6308,7 @@
   },
   "2026-11-30": {
    "complete": true,
-   "fetchedAt": "2026-12-05T23:17:50.390662+00:00",
+   "fetchedAt": "2026-12-06T04:00:04.895861+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 14093,
@@ -6335,7 +6335,7 @@
   },
   "2026-12-01": {
    "complete": true,
-   "fetchedAt": "2026-12-05T23:18:41.126739+00:00",
+   "fetchedAt": "2026-12-06T04:00:55.420552+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 10931,
@@ -6344,7 +6344,7 @@
     "statByTeam": 3823
    },
    "bytes": {
-    "taskPlan": 1249855,
+    "taskPlan": 1253041,
     "statByZone": 215946,
     "statByEmployee": 20603,
     "statByTeam": 260595
@@ -6354,7 +6354,6 @@
     "2026-12-02T09:00:00+00:00",
     "2026-12-02T12:00:00+00:00",
     "2026-12-02T14:00:00+00:00",
-    "2026-12-06T04:00:00+00:00",
     "2026-12-06T05:00:00+00:00",
     "2026-12-08T04:00:00+00:00",
     "2026-12-16T06:00:00+00:00"
@@ -6362,7 +6361,7 @@
   },
   "2026-12-02": {
    "complete": true,
-   "fetchedAt": "2026-12-05T23:19:05.059917+00:00",
+   "fetchedAt": "2026-12-06T04:01:22.697804+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 10691,
@@ -6384,7 +6383,7 @@
   },
   "2026-12-03": {
    "complete": true,
-   "fetchedAt": "2026-12-05T23:19:57.843147+00:00",
+   "fetchedAt": "2026-12-06T04:02:10.343422+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 11440,
@@ -6415,7 +6414,7 @@
   },
   "2026-12-04": {
    "complete": true,
-   "fetchedAt": "2026-12-05T23:20:45.884197+00:00",
+   "fetchedAt": "2026-12-06T04:02:54.665433+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 12545,
@@ -6440,18 +6439,18 @@
   },
   "2026-12-05": {
    "complete": true,
-   "fetchedAt": "2026-12-05T23:20:48.270110+00:00",
+   "fetchedAt": "2026-12-06T04:02:56.951228+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 236,
-    "statByZone": 0,
-    "statByEmployee": 0,
+    "statByZone": 362,
+    "statByEmployee": 362,
     "statByTeam": 0
    },
    "bytes": {
     "taskPlan": 13349,
-    "statByZone": 52,
-    "statByEmployee": 56,
+    "statByZone": 21109,
+    "statByEmployee": 21412,
     "statByTeam": 52
    },
    "openDeadlines": [
@@ -6468,7 +6467,7 @@
   },
   "2026-12-06": {
    "complete": true,
-   "fetchedAt": "2026-12-05T23:20:50.635074+00:00",
+   "fetchedAt": "2026-12-06T04:02:59.171426+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 119,
@@ -6477,7 +6476,7 @@
     "statByTeam": 0
    },
    "bytes": {
-    "taskPlan": 6032,
+    "taskPlan": 5888,
     "statByZone": 52,
     "statByEmployee": 56,
     "statByTeam": 52
@@ -6510,5 +6509,5 @@
   }
  },
  "dirs": {},
- "updatedAt": "2026-12-05T23:20:50.635090+00:00"
+ "updatedAt": "2026-12-06T04:02:59.171443+00:00"
 }
