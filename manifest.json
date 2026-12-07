@@ -5897,7 +5897,7 @@
   },
   "2026-11-09": {
    "complete": true,
-   "fetchedAt": "2026-12-06T21:52:01.098203+00:00",
+   "fetchedAt": "2026-12-07T03:28:13.909600+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 16469,
@@ -6033,7 +6033,7 @@
   },
   "2026-11-16": {
    "complete": true,
-   "fetchedAt": "2026-12-06T21:52:27.437322+00:00",
+   "fetchedAt": "2026-12-07T03:28:46.821358+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 13188,
@@ -6166,7 +6166,7 @@
   },
   "2026-11-23": {
    "complete": true,
-   "fetchedAt": "2026-12-06T21:53:25.024439+00:00",
+   "fetchedAt": "2026-12-07T03:29:38.602557+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 16705,
@@ -6308,7 +6308,7 @@
   },
   "2026-11-30": {
    "complete": true,
-   "fetchedAt": "2026-12-06T21:54:16.953976+00:00",
+   "fetchedAt": "2026-12-07T03:30:33.832420+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 14093,
@@ -6333,7 +6333,7 @@
   },
   "2026-12-01": {
    "complete": true,
-   "fetchedAt": "2026-12-06T21:55:08.599324+00:00",
+   "fetchedAt": "2026-12-07T03:31:17.805903+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 10931,
@@ -6358,7 +6358,7 @@
   },
   "2026-12-02": {
    "complete": true,
-   "fetchedAt": "2026-12-06T21:55:31.669091+00:00",
+   "fetchedAt": "2026-12-07T03:31:47.639357+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 10691,
@@ -6380,7 +6380,7 @@
   },
   "2026-12-03": {
    "complete": true,
-   "fetchedAt": "2026-12-06T21:56:23.725694+00:00",
+   "fetchedAt": "2026-12-07T03:32:40.944398+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 11440,
@@ -6408,7 +6408,7 @@
   },
   "2026-12-04": {
    "complete": true,
-   "fetchedAt": "2026-12-06T21:57:13.384239+00:00",
+   "fetchedAt": "2026-12-07T03:33:24.848121+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 12545,
@@ -6433,7 +6433,7 @@
   },
   "2026-12-05": {
    "complete": true,
-   "fetchedAt": "2026-12-06T21:57:16.804949+00:00",
+   "fetchedAt": "2026-12-07T03:33:29.644672+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 236,
@@ -6451,19 +6451,19 @@
   },
   "2026-12-06": {
    "complete": true,
-   "fetchedAt": "2026-12-06T21:57:18.826501+00:00",
+   "fetchedAt": "2026-12-07T03:33:32.340251+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 119,
-    "statByZone": 0,
-    "statByEmployee": 0,
-    "statByTeam": 0
+    "statByZone": 30,
+    "statByEmployee": 25,
+    "statByTeam": 4
    },
    "bytes": {
     "taskPlan": 9126,
-    "statByZone": 52,
-    "statByEmployee": 56,
-    "statByTeam": 52
+    "statByZone": 2033,
+    "statByEmployee": 1765,
+    "statByTeam": 816
    },
    "openDeadlines": [
     "2026-12-07T13:00:00+00:00",
@@ -6479,7 +6479,7 @@
   },
   "2026-12-07": {
    "complete": true,
-   "fetchedAt": "2026-12-06T21:57:43.246796+00:00",
+   "fetchedAt": "2026-12-07T03:34:00.350132+00:00",
    "fields": "slim",
    "counts": {
     "taskPlan": 19011,
@@ -6488,7 +6488,7 @@
     "statByTeam": 0
    },
    "bytes": {
-    "taskPlan": 1275330,
+    "taskPlan": 1282158,
     "statByZone": 52,
     "statByEmployee": 56,
     "statByTeam": 52
@@ -6550,5 +6550,5 @@
   }
  },
  "dirs": {},
- "updatedAt": "2026-12-06T21:57:43.246811+00:00"
+ "updatedAt": "2026-12-07T03:34:00.350148+00:00"
 }
